@@ -43,3 +43,17 @@ body {
   cursor: pointer;
   transition: background-color 0.3s;
 }
+
+button,
+.forceButtons button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  background-color: #ff006e;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
